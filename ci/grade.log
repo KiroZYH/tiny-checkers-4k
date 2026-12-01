@@ -1,37 +1,37 @@
 kit tiny-checkers-01-run-20261201 dev: verified 43 files
 practice trial 0, drawn from drand round 34401512
-bot /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ 5a0860b3c7bb7445ca794f145b6d0d9b87062f0a: 7 entries
-upstream no model (no key nor --gateway given, and this competition does not require model calls); trials kept in /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c1-751b-726e-af3e-b677ea8cc0e4
+bot /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ worktree@80724047d3c5: 7 entries
+upstream no model (no key nor --gateway given, and this competition does not require model calls); trials kept in /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c3-50bb-759c-9911-a596ef088755
 trial 0: live pass on practice/trial-0/
-trial 0: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 5e67336405ec31a30fe18830dcfb0bbdf8d45123bce0bdef746d152467020503)
+trial 0: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 487fe7c00aaefe6a06ce3480b5dbb3795a5a7b968ccb440ffa073926d7082870)
 trial 0: finished
 L1 regrade of the kept run: each trial's state export re-scored by the sealed scorer, the trials re-aggregated (cli/regrade.ts regradeAgentRun)
 L1 regrade: reproduced byte for byte
 tiny-checkers-01-run-20261201 dev, driver docker
-bot       /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ 5a0860b3c7bb7445ca794f145b6d0d9b87062f0a
+bot       /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ worktree@80724047d3c5
 status    finished
 upstream  no model (no key nor --gateway given, and this competition does not require model calls): every model call of a live pass, metered against $0.01 a trial
 trial 0   practice/trial-0/, instance fe1ab3432e85d658b280986aae3d8bfdc615b05c937522c0b47bfd517222b292: finished
-  live    live_done: the entry exited with code 137 after 7.2 s
+  live    live_done: the entry exited with code 137 after 6.7 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json 4485efe0db27d3418ebe1a7c45854ea12e3cff2b48246a62b135335aa734ad36 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 5e67336405ec31a30fe18830dcfb0bbdf8d45123bce0bdef746d152467020503), so it met the same house
+  replay  matched: state.json 0cb133a1514cd21530110d5e47755da7f005a3d2791592fc3f6daed568c691dd again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 487fe7c00aaefe6a06ce3480b5dbb3795a5a7b968ccb440ffa073926d7082870), so it met the same house
   scores  {"draws":0,"elo":0,"elo_perfect":3083,"losses":4,"spare_plies":0,"wins":0,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c1-751b-726e-af3e-b677ea8cc0e4/trial-0 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c1-751b-726e-af3e-b677ea8cc0e4/trial-0/cassette.json)
-kept      /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c1-751b-726e-af3e-b677ea8cc0e4 (trials.json, result.json, summary.json and each trial-<t>/)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c3-50bb-759c-9911-a596ef088755/trial-0 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c3-50bb-759c-9911-a596ef088755/trial-0/cassette.json)
+kept      /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a231c3-50bb-759c-9911-a596ef088755 (trials.json, result.json, summary.json and each trial-<t>/)
 scores    {"draws":0,"elo":0,"elo_perfect":3083,"losses":4,"spare_plies":0,"wins":0,"working":1} (each column's mean over the one trial; no 90% interval at one trial)
 trials    1 finished, 0 timeout, 0 nondeterministic; 1 of 1 stores working
 spend     $0.000000 over 0 model requests (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
 cost      unpriced over 0 usage lines (provenance none)
-authored  0.000000000 of 334 counted lines
+authored  0.000000000 of 367 counted lines
 eligible  ranked yes, prize no, efficiency no (no_transcripts, coverage_below_gate, cost_unpriced)
           the grade's alone: where tiny-checkers-01-run-20261201 requires transcripts, the site's transcript gate runs at submission and can still refuse the entry (thinking_reproduces, thinking_revised and the rest); `makefun check --kit . --repo <your repository>` runs that gate over your transcripts, or where the competition takes no transcript upload says each check's bar
-action_log_sha256 ae2e74b80d5c384c8fe263156bebf61d0050914f6a16cb4fcf3e89d0e391dda6
-result_sha256     e202b9efd3e36d13a8a9738a673a1e40b4bceec1b56787254a374ad8691437e7
+action_log_sha256 4d5c64df8d55d67b97818550741295ed605da8a693fe2e46c67d55276815b04c
+result_sha256     480ae19fff78e01ade01f0c9f63f3d4a70e37f95d87a7dfc91578dadbaf7cce1
 L1 regrade        reproduced byte for byte from the kept run: every trial's state export re-scored by the sealed scorer, the trials re-aggregated
 this checkout's grader is not the kit's:
   - node: the server's grader process runs node v26.13.1, this one node v24.22.3. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores
 note: a model answers differently each time, so this result_sha256 is these trials', never the server's: each trial's replay check is what says whether it would count in the final (a nondeterministic trial leaves the run unranked)
 note: no model was behind the gateway: neither ANTHROPIC_API_KEY, OPENAI_API_KEY nor --gateway was given, and this competition does not require model calls (harness.model_calls: optional), so a model call the entry made met an upstream error, where the server's live pass would have reached the model; to grade an entry that calls one, set one of those keys or give --gateway
-note: trial 0: its env drew this trial's house seed (house_trial_seed 5e67336405ec31a30fe18830dcfb0bbdf8d45123bce0bdef746d152467020503) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 0: its env drew this trial's house seed (house_trial_seed 487fe7c00aaefe6a06ce3480b5dbb3795a5a7b968ccb440ffa073926d7082870) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
 GRADE_EXIT=0
