@@ -5,26 +5,28 @@ permissions:
 jobs:
   grade:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: fetch kit
         run: |
           curl -sSL -o /tmp/kit.tgz https://make.fun/c/tiny-checkers-01-run-20261201/kit
           mkdir -p /tmp/kit && tar -xzf /tmp/kit.tgz -C /tmp/kit
-          ls /tmp/kit
       - name: grade like the server
         run: |
           set +e
           cd /tmp/kit/tiny-checkers-01-run-20261201-kit
-          node cli/makefun.mjs grade-local --kit . --bot "$GITHUB_WORKSPACE" --driver docker 2>&1 | tee /tmp/grade.log
-          echo "GRADE_EXIT=$?" | tee -a /tmp/grade.log
+          node cli/makefun.mjs grade-local --kit . --bot "$GITHUB_WORKSPACE" --driver docker > /tmp/grade.log 2>&1
+          echo "GRADE_EXIT=$?" >> /tmp/grade.log
+          cat /tmp/grade.log
       - name: publish result
         if: always()
         run: |
           mkdir -p "$GITHUB_WORKSPACE/ci"
-          cp /tmp/grade.log "$GITHUB_WORKSPACE/ci/grade.log" || true
+          cp /tmp/grade.log "$GITHUB_WORKSPACE/ci/grade.log" || echo "no log" > "$GITHUB_WORKSPACE/ci/grade.log"
           cd "$GITHUB_WORKSPACE"
           git config user.email ci@local && git config user.name ci
-          git add -A ci && git commit -m "ci: grade result $(date -u +%H:%M:%SZ)" || echo nothing
+          git add -f ci && git commit -m "ci: grade result $(date -u +%H:%M:%SZ)" || echo nothing-to-commit
           git push origin HEAD:ci-grade || echo push-failed
