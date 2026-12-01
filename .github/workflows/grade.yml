@@ -20,13 +20,20 @@ jobs:
           cd /tmp/kit/tiny-checkers-01-run-20261201-kit
           node cli/makefun.mjs grade-local --kit . --bot "$GITHUB_WORKSPACE" --driver docker --worktree > /tmp/grade.log 2>&1
           echo "GRADE_EXIT=$?" >> /tmp/grade.log
-          cat /tmp/grade.log
+          grep -E "^\s*(live|scores|trial 0)" /tmp/grade.log | head -20
       - name: publish result
         if: always()
         run: |
           mkdir -p "$GITHUB_WORKSPACE/ci"
-          cp /tmp/grade.log "$GITHUB_WORKSPACE/ci/grade.log" || echo "no log" > "$GITHUB_WORKSPACE/ci/grade.log"
+          cp /tmp/grade.log "$GITHUB_WORKSPACE/ci/grade-${GITHUB_RUN_ID}.log" || echo "no log" > "$GITHUB_WORKSPACE/ci/grade-${GITHUB_RUN_ID}.log"
+          cp /tmp/grade.log "$GITHUB_WORKSPACE/ci/grade.log" 2>/dev/null || true
           cd "$GITHUB_WORKSPACE"
           git config user.email ci@local && git config user.name ci
-          git add -f ci && git commit -m "ci: grade result $(date -u +%H:%M:%SZ)" || echo nothing-to-commit
-          git push origin HEAD:ci-grade || echo push-failed
+          git add -A ci
+          if git diff --cached --quiet; then echo "nothing"; else
+            git commit -m "ci: grade ${GITHUB_SHA:0:8} run ${GITHUB_RUN_ID}"
+          fi
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin ci-grade >/dev/null 2>&1
+            git push origin HEAD:ci-grade && break || sleep 5
+          done
