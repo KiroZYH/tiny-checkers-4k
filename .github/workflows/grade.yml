@@ -18,7 +18,7 @@ jobs:
         run: |
           set +e
           cd /tmp/kit/tiny-checkers-01-run-20261201-kit
-          node cli/makefun.mjs grade-local --kit . --bot "$GITHUB_WORKSPACE" --driver docker --worktree > /tmp/grade.log 2>&1
+          node cli/makefun.mjs grade-local --kit . --bot "$GITHUB_WORKSPACE" --driver docker --worktree --instances 7 > /tmp/grade.log 2>&1
           echo "GRADE_EXIT=$?" >> /tmp/grade.log
           grep -E "^\s*(live|scores|trial 0)" /tmp/grade.log | head -20
       - name: publish result
