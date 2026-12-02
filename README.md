@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/KiroZYH/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/KiroZYH/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A 4 KB standard-library Python 3.13 English draughts engine with 32-square bitboards, Texel-fitted half-board lookup evaluation, startup retrograde 2/3-piece and 2K-vs-2K endgame tables with 40-ply draw tracking, and PVS alpha-beta search with LMR, RFP, killers, history, and single-reply extensions.
+A 4,096-byte standard-library Python 3.13 English draughts engine. The 36-bit ghost-square board supports incremental four-channel SCReLU evaluation, exact two- and three-piece and four- and five-king endgames, and PVS with promotion quiescence, killer ordering, IIR and shallow late-move pruning. Search prioritizes positions with six to twelve pieces. Seven local practice trials averaged 1476.6 Elo across 168 games.
 
 ## Run it
 
