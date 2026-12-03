@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/KiroZYH/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/KiroZYH/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A 4,096-byte standard-library Python 3.13 English draughts engine. The 36-bit ghost-square board supports incremental four-channel SCReLU evaluation, exact two- and three-piece and four- and five-king endgames, and PVS with promotion quiescence, killer ordering, IIR and shallow late-move pruning. Search prioritizes positions with six to twelve pieces. Seven local practice trials averaged 1476.6 Elo across 168 games.
+A 4,093-byte standard-library Python 3.13 English draughts engine. It uses a 36-bit ghost-square board, incremental four-channel Pair-net evaluation and principal variation search with ProbCut. Exact endgame tables cover all positions with up to four pieces and all five-king endings. Table lookups account for the 40-ply no-capture draw rule. The initial move budget is 24,000 nodes with 6 to 12 pieces and 11,500 otherwise.
 
 ## Run it
 
