@@ -1,104 +1,104 @@
 kit tiny-checkers-01-run-20261201 dev: verified 43 files
 practice trials 0 to 6, drawn from drand round 34401512
-bot /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ worktree@480a2eba18d4: 11 entries
-upstream no model (no key nor --gateway given, and this competition does not require model calls); trials kept in /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164
+bot /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ worktree@640410afd132: 12 entries
+upstream no model (no key nor --gateway given, and this competition does not require model calls); trials kept in /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401
 trial 0: live pass on practice/trial-0/
-trial 0: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed bfdfdc70e4163e53169f6971664777dd28a4bdeeb6569286b86dd5a5f78fad7b)
+trial 0: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed aaf40969c8d6f91dc85383d2116346fdc0bed79a34704456cf96fbf7b6bad19d)
 trial 0: finished
 trial 1: live pass on practice/trial-1/
-trial 1: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 942f1f1e8640970fd17741bdf11fa62045fe0ea51732db695c2dbc64a50b5819)
+trial 1: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed b7ceca3fc9e4f3b4bc4e58d20ad8df731f911fa48f6becd439a4f6393764c53b)
 trial 1: finished
 trial 2: live pass on practice/trial-2/
-trial 2: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 0df9bc8e36678d78d142318f237ec6ec5682056e1958fc2aea6c2614fb50e91e)
+trial 2: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed e4c7abcac1c9052a8ba3d13babeb633fbc392393a2e96752aeb84f9ffb8431b6)
 trial 2: finished
 trial 3: live pass on practice/trial-3/
-trial 3: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 8f7cae331b7fb67c31781cb897da6827d894300bbbdb1773b4ef400270225675)
+trial 3: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 1b7654f1ba022dc0e18a0f2ca0c0655feb2e1ae926e77367d5d6dbc05c577b4c)
 trial 3: finished
 trial 4: live pass on practice/trial-4/
-trial 4: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 57fdff97013972d3885100ae0e441e7075870f3439cee1e5f48c512389bd6be4)
+trial 4: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed d3cf1c957779645de2f9b95771858e7c419af83816af8c2db8e4d392ac38f8d0)
 trial 4: finished
 trial 5: live pass on practice/trial-5/
-trial 5: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 7e5e3d197091c47d19f158e0201d880d71329cdeda44e93304f88b73af81bbe9)
+trial 5: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed f5334f20bd116d9aae0419e4c99ca45b03a75b60930d50ee30f9e20852391f9c)
 trial 5: finished
 trial 6: live pass on practice/trial-6/
-trial 6: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 01391bec9cc9d7ad54aa4d232d2d2e4017b94b13db41194daee1b8a11511a7e2)
+trial 6: live_done, 0 gateway requests, 0 model calls; replaying its cassette, its env handed the house seed its live pass's env drew (house_trial_seed 4ac8cea454ab539505d42c322eba135bbecd3d7404afb41a78829bcc0ce9cecc)
 trial 6: finished
 L1 regrade of the kept run: each trial's state export re-scored by the sealed scorer, the trials re-aggregated (cli/regrade.ts regradeAgentRun)
 L1 regrade: reproduced byte for byte
 tiny-checkers-01-run-20261201 dev, driver docker
-bot       /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ worktree@480a2eba18d4
+bot       /home/runner/work/tiny-checkers-4k/tiny-checkers-4k @ worktree@640410afd132
 status    finished
 upstream  no model (no key nor --gateway given, and this competition does not require model calls): every model call of a live pass, metered against $0.01 a trial
 trial 0   practice/trial-0/, instance fe1ab3432e85d658b280986aae3d8bfdc615b05c937522c0b47bfd517222b292: finished
-  live    live_done: the entry exited with code 0 after 289.7 s
+  live    live_done: the entry exited with code 0 after 495.7 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json 39e39ddb0527db7fbeaec659b8fa5c64ba59503d7cc4168cd336e3963a928d2a again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed bfdfdc70e4163e53169f6971664777dd28a4bdeeb6569286b86dd5a5f78fad7b), so it met the same house
-  scores  {"draws":16,"elo":1472,"elo_perfect":3083,"losses":1,"spare_plies":2012,"wins":7,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-0 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-0/cassette.json)
+  replay  matched: state.json 9577c688fc3a935aa3c6d2f87dc2737d3d48a0b1d47386074df9aeba94ab388d again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed aaf40969c8d6f91dc85383d2116346fdc0bed79a34704456cf96fbf7b6bad19d), so it met the same house
+  scores  {"draws":10,"elo":1513,"elo_perfect":3083,"losses":8,"spare_plies":1679,"wins":6,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-0 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-0/cassette.json)
 trial 1   practice/trial-1/, instance d2b143a819cb58a9af29467860fc3466827f60da960f893e88ce275f2bce110b: finished
-  live    live_done: the entry exited with code 0 after 262.5 s
+  live    live_done: the entry exited with code 0 after 517.8 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json 50970bbe00b5723cb68675245e0348f584b074d84381d5338e90485805750782 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 942f1f1e8640970fd17741bdf11fa62045fe0ea51732db695c2dbc64a50b5819), so it met the same house
-  scores  {"draws":15,"elo":1438,"elo_perfect":3079,"losses":3,"spare_plies":1793,"wins":6,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-1 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-1/cassette.json)
+  replay  matched: state.json d8022b71d7e1fc6b50a3a9e49ee7772fc0fecbdeb65ad05c6c4a9dc49ca6df3a again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed b7ceca3fc9e4f3b4bc4e58d20ad8df731f911fa48f6becd439a4f6393764c53b), so it met the same house
+  scores  {"draws":19,"elo":1551,"elo_perfect":3079,"losses":4,"spare_plies":288,"wins":1,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-1 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-1/cassette.json)
 trial 2   practice/trial-2/, instance 73b7f43e9a4dcfba9afaa0906a5031bcff52fe02a584bab2003b2b267c32cb0d: finished
-  live    live_done: the entry exited with code 0 after 269.4 s
+  live    live_done: the entry exited with code 0 after 491.3 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json 200fa1f1d6c53ac5ef9b92554229f208f608cc87157ed1210f569e796b0841d2 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 0df9bc8e36678d78d142318f237ec6ec5682056e1958fc2aea6c2614fb50e91e), so it met the same house
-  scores  {"draws":11,"elo":1430,"elo_perfect":3078,"losses":7,"spare_plies":1754,"wins":6,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-2 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-2/cassette.json)
+  replay  matched: state.json b22139f067e4b9dd20a9eec2a3bfaa3842785fe1172c320aa26d9c9719ffda8f again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed e4c7abcac1c9052a8ba3d13babeb633fbc392393a2e96752aeb84f9ffb8431b6), so it met the same house
+  scores  {"draws":13,"elo":1589,"elo_perfect":3078,"losses":5,"spare_plies":1690,"wins":6,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-2 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-2/cassette.json)
 trial 3   practice/trial-3/, instance f1bbad9b87f260a7f8cd3ab389ec28c1aad9e8c4a59e415cb51109d150bbf002: finished
-  live    live_done: the entry exited with code 0 after 288.6 s
+  live    live_done: the entry exited with code 0 after 502.4 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json efbc10970259e939d55dfd81868734c41ab7f5dc64ffd38a31cee68d90f1f011 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 8f7cae331b7fb67c31781cb897da6827d894300bbbdb1773b4ef400270225675), so it met the same house
-  scores  {"draws":11,"elo":1447,"elo_perfect":3079,"losses":6,"spare_plies":1988,"wins":7,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-3 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-3/cassette.json)
+  replay  matched: state.json 4bee39e662eace0728252074d2613fc56e03672911b4afd1e9398039f9268567 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 1b7654f1ba022dc0e18a0f2ca0c0655feb2e1ae926e77367d5d6dbc05c577b4c), so it met the same house
+  scores  {"draws":11,"elo":1506,"elo_perfect":3079,"losses":8,"spare_plies":1435,"wins":5,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-3 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-3/cassette.json)
 trial 4   practice/trial-4/, instance 7e5230859489de09eae24d9a4e8ae719287aa49648a124507d4405c1247e6b01: finished
-  live    live_done: the entry exited with code 0 after 244.4 s
+  live    live_done: the entry exited with code 0 after 519.4 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json 72d389515e440c70c5c2221c198a60c9f9ab5f7f556e9025928998d1438dd900 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 57fdff97013972d3885100ae0e441e7075870f3439cee1e5f48c512389bd6be4), so it met the same house
-  scores  {"draws":15,"elo":1495,"elo_perfect":3083,"losses":7,"spare_plies":564,"wins":2,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-4 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-4/cassette.json)
+  replay  matched: state.json b3ccd35c2b3384ccc97926c675a81bd7a520bbb5174e600fd38e92a5653998d0 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed d3cf1c957779645de2f9b95771858e7c419af83816af8c2db8e4d392ac38f8d0), so it met the same house
+  scores  {"draws":14,"elo":1532,"elo_perfect":3083,"losses":6,"spare_plies":1075,"wins":4,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-4 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-4/cassette.json)
 trial 5   practice/trial-5/, instance bb6a4a42526249359bdc18374c5c7d915b7b110bfbf71124b407986907807b55: finished
-  live    live_done: the entry exited with code 0 after 244.3 s
+  live    live_done: the entry exited with code 0 after 513.4 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json c4c5bde49b7b0d866c6a494493019144aa2f6a0991d725d614b4b8093208cf9d again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 7e5e3d197091c47d19f158e0201d880d71329cdeda44e93304f88b73af81bbe9), so it met the same house
-  scores  {"draws":11,"elo":1501,"elo_perfect":3079,"losses":7,"spare_plies":1721,"wins":6,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-5 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-5/cassette.json)
+  replay  matched: state.json f90edcceee877bb259a187cf46960c4b2f933460e85b8eba04acd029e17cf16b again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed f5334f20bd116d9aae0419e4c99ca45b03a75b60930d50ee30f9e20852391f9c), so it met the same house
+  scores  {"draws":7,"elo":1505,"elo_perfect":3079,"losses":9,"spare_plies":2261,"wins":8,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-5 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-5/cassette.json)
 trial 6   practice/trial-6/, instance 4045a95d9bc008f54eb732a2ee0e12059982286a08698b4adafb7e86d5d082ba: finished
-  live    live_done: the entry exited with code 0 after 279.0 s
+  live    live_done: the entry exited with code 0 after 499.4 s
   spend   $0.000000 over 0 requests: 0 answered, 0 refused by the trial's policy, 0 upstream errors (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
   calls   0 model calls: what the LLM agent floor counts, a completion the model answered using tokens (a models listing is none)
-  replay  matched: state.json fc78cc2af3acef6a2aa34f87f6209974e0eebdfaac3dbf5664ba40914fb6a79e again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 01391bec9cc9d7ad54aa4d232d2d2e4017b94b13db41194daee1b8a11511a7e2), so it met the same house
-  scores  {"draws":10,"elo":1441,"elo_perfect":3083,"losses":7,"spare_plies":2005,"wins":7,"working":1} (the scorer's scores.json)
-  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-6 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164/trial-6/cassette.json)
-kept      /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23a16-402b-76b6-abdb-7826da916164 (trials.json, result.json, summary.json and each trial-<t>/)
-scores    {"draws":12.714286,"elo":1460.571429,"elo_perfect":3080.571429,"losses":5.428571,"spare_plies":1691,"wins":5.857143,"working":1} (each column's mean over 7 trials; 90% interval of the primary column 1439.450926 .. 1481.691932)
+  replay  matched: state.json 4bb61871068c7c0046d25f265bfdd03045f900acfe4e8326787685d6b3085db8 again, byte for byte, every one of the cassette's 0 entries consumed; no model was called; its env was handed the house seed its live pass's env drew as it started (house_trial_seed 4ac8cea454ab539505d42c322eba135bbecd3d7404afb41a78829bcc0ce9cecc), so it met the same house
+  scores  {"draws":12,"elo":1608,"elo_perfect":3083,"losses":6,"spare_plies":1745,"wins":6,"working":1} (the scorer's scores.json)
+  kept    /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-6 (its replay check alone: --replay /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401/trial-6/cassette.json)
+kept      /home/runner/.makefun/trials/tiny-checkers-01-run-20261201/01a23fc1-6d29-707d-8af7-af659b36d401 (trials.json, result.json, summary.json and each trial-<t>/)
+scores    {"draws":12.285714,"elo":1543.428571,"elo_perfect":3080.571429,"losses":6.571429,"spare_plies":1453.285714,"wins":5.142857,"working":1} (each column's mean over 7 trials; 90% interval of the primary column 1513.090365 .. 1573.766777)
 trials    7 finished, 0 timeout, 0 nondeterministic; 7 of 7 stores working
 spend     $0.000000 over 0 model requests (pricing 7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549)
 cost      unpriced over 0 usage lines (provenance none)
-authored  0.000000000 of 789 counted lines
+authored  0.000000000 of 893 counted lines
 eligible  ranked yes, prize no, efficiency no (no_transcripts, coverage_below_gate, cost_unpriced)
           the grade's alone: where tiny-checkers-01-run-20261201 requires transcripts, the site's transcript gate runs at submission and can still refuse the entry (thinking_reproduces, thinking_revised and the rest); `makefun check --kit . --repo <your repository>` runs that gate over your transcripts, or where the competition takes no transcript upload says each check's bar
-action_log_sha256 1a84c075fb6b8b08d120f783031e177e471dddf1c83e0ab8a761168e1e82e152
-result_sha256     0ef5074dbad30efee3cc666dacc7bf7239c2cf133a25838e3a5baf964ce5041f
+action_log_sha256 7c21cf83315ceef15591a17d0f6103029be0ee9318cec67e03198a3ed945cd15
+result_sha256     79e86ef9f999d9e7afd9ea0828c2aa613b64f332712ceba040ed990b2215c9c1
 L1 regrade        reproduced byte for byte from the kept run: every trial's state export re-scored by the sealed scorer, the trials re-aggregated
 this checkout's grader is not the kit's:
   - node: the server's grader process runs node v26.13.1, this one node v24.22.3. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores
 note: a model answers differently each time, so this result_sha256 is these trials', never the server's: each trial's replay check is what says whether it would count in the final (a nondeterministic trial leaves the run unranked)
 note: --instances 7: the server grades a dev submission on practice/trial-0/ alone, so this run's dataset_sha256 and seed are not a dev run's
 note: no model was behind the gateway: neither ANTHROPIC_API_KEY, OPENAI_API_KEY nor --gateway was given, and this competition does not require model calls (harness.model_calls: optional), so a model call the entry made met an upstream error, where the server's live pass would have reached the model; to grade an entry that calls one, set one of those keys or give --gateway
-note: trial 0: its env drew this trial's house seed (house_trial_seed bfdfdc70e4163e53169f6971664777dd28a4bdeeb6569286b86dd5a5f78fad7b) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
-note: trial 1: its env drew this trial's house seed (house_trial_seed 942f1f1e8640970fd17741bdf11fa62045fe0ea51732db695c2dbc64a50b5819) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
-note: trial 2: its env drew this trial's house seed (house_trial_seed 0df9bc8e36678d78d142318f237ec6ec5682056e1958fc2aea6c2614fb50e91e) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
-note: trial 3: its env drew this trial's house seed (house_trial_seed 8f7cae331b7fb67c31781cb897da6827d894300bbbdb1773b4ef400270225675) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
-note: trial 4: its env drew this trial's house seed (house_trial_seed 57fdff97013972d3885100ae0e441e7075870f3439cee1e5f48c512389bd6be4) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
-note: trial 5: its env drew this trial's house seed (house_trial_seed 7e5e3d197091c47d19f158e0201d880d71329cdeda44e93304f88b73af81bbe9) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
-note: trial 6: its env drew this trial's house seed (house_trial_seed 01391bec9cc9d7ad54aa4d232d2d2e4017b94b13db41194daee1b8a11511a7e2) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 0: its env drew this trial's house seed (house_trial_seed aaf40969c8d6f91dc85383d2116346fdc0bed79a34704456cf96fbf7b6bad19d) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 1: its env drew this trial's house seed (house_trial_seed b7ceca3fc9e4f3b4bc4e58d20ad8df731f911fa48f6becd439a4f6393764c53b) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 2: its env drew this trial's house seed (house_trial_seed e4c7abcac1c9052a8ba3d13babeb633fbc392393a2e96752aeb84f9ffb8431b6) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 3: its env drew this trial's house seed (house_trial_seed 1b7654f1ba022dc0e18a0f2ca0c0655feb2e1ae926e77367d5d6dbc05c577b4c) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 4: its env drew this trial's house seed (house_trial_seed d3cf1c957779645de2f9b95771858e7c419af83816af8c2db8e4d392ac38f8d0) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 5: its env drew this trial's house seed (house_trial_seed f5334f20bd116d9aae0419e4c99ca45b03a75b60930d50ee30f9e20852391f9c) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
+note: trial 6: its env drew this trial's house seed (house_trial_seed 4ac8cea454ab539505d42c322eba135bbecd3d7404afb41a78829bcc0ce9cecc) from the OS's randomness as it started, so its replay ran with the sealed env, unchanged, handed that same seed (a launcher in front of it answers its draw with it) and meeting the live pass's house, as a scored instance's replay meets its sealed seed: the replay's verdict is the entry's own
 GRADE_EXIT=0
